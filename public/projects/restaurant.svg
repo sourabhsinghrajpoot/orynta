@@ -1,0 +1,15 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#070815"/>
+  <circle cx="900" cy="130" r="250" fill="#7C3AED" opacity=".35"/>
+  <circle cx="240" cy="610" r="260" fill="#00D4FF" opacity=".18"/>
+  <rect x="92" y="86" width="1016" height="578" rx="34" fill="white" opacity=".08" stroke="white" stroke-opacity=".16"/>
+  <rect x="142" y="136" width="360" height="420" rx="26" fill="#120F24"/>
+  <path d="M184 475C258 330 326 362 438 214" stroke="#00D4FF" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="300" cy="292" r="96" fill="#7C3AED" opacity=".75"/>
+  <rect x="548" y="164" width="420" height="28" rx="14" fill="white" opacity=".85"/>
+  <rect x="548" y="220" width="330" height="18" rx="9" fill="white" opacity=".42"/>
+  <rect x="548" y="282" width="462" height="98" rx="22" fill="white" opacity=".1"/>
+  <rect x="548" y="416" width="190" height="58" rx="29" fill="#00D4FF"/>
+  <rect x="762" y="416" width="190" height="58" rx="29" fill="white" opacity=".12"/>
+  <text x="548" y="560" fill="white" font-family="Arial" font-size="44" font-weight="700">Aurora Table</text>
+</svg>

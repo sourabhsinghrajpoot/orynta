@@ -1,0 +1,12 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#050816"/>
+  <path d="M0 610L230 430L450 520L670 300L1200 520V750H0V610Z" fill="#0F1732"/>
+  <path d="M110 500L260 380L410 500V650H110V500Z" fill="#7C3AED" opacity=".72"/>
+  <path d="M510 420L720 250L930 420V650H510V420Z" fill="#111B3C"/>
+  <path d="M560 430H880V650H560V430Z" fill="white" opacity=".08"/>
+  <circle cx="870" cy="185" r="150" fill="#00D4FF" opacity=".18"/>
+  <rect x="145" y="108" width="360" height="150" rx="30" fill="white" opacity=".1" stroke="white" stroke-opacity=".16"/>
+  <rect x="180" y="145" width="250" height="24" rx="12" fill="white" opacity=".82"/>
+  <rect x="180" y="195" width="160" height="18" rx="9" fill="#00D4FF" opacity=".85"/>
+  <text x="610" y="592" fill="white" font-family="Arial" font-size="42" font-weight="700">EstateSignal</text>
+</svg>

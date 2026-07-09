@@ -1,0 +1,13 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#07101F"/>
+  <circle cx="280" cy="210" r="230" fill="#00D4FF" opacity=".16"/>
+  <circle cx="930" cy="560" r="260" fill="#7C3AED" opacity=".28"/>
+  <rect x="120" y="110" width="960" height="530" rx="36" fill="white" opacity=".08" stroke="white" stroke-opacity=".16"/>
+  <rect x="180" y="178" width="300" height="350" rx="28" fill="#0B1630"/>
+  <path d="M330 238V468M215 353H445" stroke="#00D4FF" stroke-width="36" stroke-linecap="round"/>
+  <rect x="548" y="178" width="360" height="26" rx="13" fill="white" opacity=".86"/>
+  <rect x="548" y="235" width="470" height="18" rx="9" fill="white" opacity=".4"/>
+  <path d="M548 372C610 270 676 470 742 372C808 274 856 372 1000 372" stroke="#7C3AED" stroke-width="10" stroke-linecap="round"/>
+  <rect x="548" y="480" width="220" height="58" rx="29" fill="#00D4FF"/>
+  <text x="548" y="590" fill="white" font-family="Arial" font-size="42" font-weight="700">MediPilot</text>
+</svg>

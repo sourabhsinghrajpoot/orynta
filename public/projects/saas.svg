@@ -1,0 +1,13 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#050816"/>
+  <rect x="96" y="82" width="1008" height="586" rx="34" fill="white" opacity=".08" stroke="white" stroke-opacity=".16"/>
+  <rect x="96" y="82" width="232" height="586" rx="34" fill="#0A0E22"/>
+  <rect x="142" y="148" width="134" height="18" rx="9" fill="#00D4FF"/>
+  <rect x="142" y="220" width="126" height="14" rx="7" fill="white" opacity=".34"/>
+  <rect x="142" y="270" width="150" height="14" rx="7" fill="white" opacity=".24"/>
+  <rect x="382" y="140" width="250" height="150" rx="26" fill="#7C3AED" opacity=".72"/>
+  <rect x="670" y="140" width="350" height="150" rx="26" fill="white" opacity=".1"/>
+  <path d="M404 514C485 382 555 480 630 390C705 300 788 400 870 310C915 260 960 260 1016 300" stroke="#00D4FF" stroke-width="10" stroke-linecap="round"/>
+  <rect x="382" y="346" width="638" height="230" rx="28" fill="white" opacity=".06"/>
+  <text x="394" y="234" fill="white" font-family="Arial" font-size="52" font-weight="700">SaaSGrid OS</text>
+</svg>
