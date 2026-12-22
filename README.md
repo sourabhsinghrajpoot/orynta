@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Orynta
 
-## Getting Started
+Orynta is a digital studio website presenting web development, SaaS, and automation services. The homepage is composed from reusable sections for services, selected work, process, pricing, FAQs, testimonials, and contact.
 
-First, run the development server:
+## Built with
+
+- Next.js App Router
+- React 19 and TypeScript
+- Tailwind CSS
+- Framer Motion and GSAP for animation
+- Lenis for smooth scrolling
+- Three.js and React Three Fiber for 3D experiences
+- Lucide React icons
+
+## Getting started
+
+### Requirements
+
+- Node.js 20 or later
+- npm
+
+### Install and run
 
 ```bash
+git clone https://github.com/sourabhsinghrajpoot/orynta.git
+cd orynta
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev    # Start the local development server
+npm run lint   # Run ESLint
+npm run build  # Create a production build
+npm run start  # Serve the production build
+```
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```text
+src/
+  app/
+    page.tsx                 # Composes the homepage sections
+  components/
+    sections/                # Navigation, hero, services, portfolio,
+                             # process, pricing, FAQ, contact, and more
+    site/                    # Shared page behaviour and transitions
+    three/                   # 3D scene components
+    ui/                      # Reusable interface components
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Homepage composition
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The homepage currently brings together these sections:
 
-## Deploy on Vercel
+1. Navigation and hero
+2. Trusted-by content and services
+3. Portfolio and process timeline
+4. Why choose Orynta and testimonials
+5. Pricing, FAQ, and contact
+6. Footer
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Shared site components provide smooth scrolling, cursor glow, and page transitions.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Development notes
+
+- Keep reusable page sections in `src/components/sections`.
+- Keep shared site behaviour in `src/components/site`.
+- Keep 3D scene work isolated in `src/components/three`.
+- Run `npm run lint` and `npm run build` before merging changes.
+- Do not commit local environment files, credentials, or private client information.
+
+## License
+
+No license has been added yet. All rights remain with the repository owner unless a license is added.
